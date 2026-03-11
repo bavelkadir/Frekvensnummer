@@ -31,7 +31,7 @@ public class TestRunner
 
 
     // Hjälpmetod för att räkna hur många gånger en siffra förekommer i arrayen
-    private static int RaknaForekomster(int[] arr, int siffra)
+    private static int RaknaForekomster(int[] arr, int siffra) 
     {
         int count = 0;
 
