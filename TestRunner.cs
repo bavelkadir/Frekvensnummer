@@ -34,7 +34,7 @@ public class TestRunner
     private static int RaknaForekomster(int[] arr, int siffra)
     {
         int count = 0;
-
+        
         // Räkna hur många gånger siffra förekommer i arr
         foreach (int tal in arr)
         {
